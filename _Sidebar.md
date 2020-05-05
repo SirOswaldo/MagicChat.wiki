@@ -1,3 +1,3 @@
-* ### Página Principal
+* ### [Página de Inicio](https://github.com/SirOswaldo/MagicChat/wiki/P%C3%A1gina-de-Inicio)
 * Configuración
   * Canales
