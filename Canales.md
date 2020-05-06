@@ -1,4 +1,4 @@
-### Atributos básicos de un canal
+### Atributos de un canal
 
 ``` Yaml
 # Este atributo determina que es el canal por defecto
